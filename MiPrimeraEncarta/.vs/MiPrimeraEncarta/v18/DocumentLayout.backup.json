@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\sgjas\\source\\repos\\MiPrimeraEncarta\\",
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\gitMVC\\lol\\MiPrimeraEncarta\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{68B96A12-D731-4CE0-9E42-053EAE2D0325}|MiPrimeraEncarta\\MiPrimeraEncarta.csproj|c:\\users\\sgjas\\source\\repos\\miprimeraencarta\\miprimeraencarta\\form1 .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{68B96A12-D731-4CE0-9E42-053EAE2D0325}|MiPrimeraEncarta\\MiPrimeraEncarta.csproj|solutionrelative:miprimeraencarta\\form1 .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{68B96A12-D731-4CE0-9E42-053EAE2D0325}|MiPrimeraEncarta\\MiPrimeraEncarta.csproj|c:\\users\\administrator\\desktop\\gitmvc\\lol\\miprimeraencarta\\miprimeraencarta\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68B96A12-D731-4CE0-9E42-053EAE2D0325}|MiPrimeraEncarta\\MiPrimeraEncarta.csproj|solutionrelative:miprimeraencarta\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +14,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 135,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -41,16 +41,20 @@
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1 .cs",
-              "DocumentMoniker": "C:\\Users\\sgjas\\source\\repos\\MiPrimeraEncarta\\MiPrimeraEncarta\\Form1 .cs",
-              "RelativeDocumentMoniker": "MiPrimeraEncarta\\Form1 .cs",
-              "ToolTip": "C:\\Users\\sgjas\\source\\repos\\MiPrimeraEncarta\\MiPrimeraEncarta\\Form1 .cs",
-              "RelativeToolTip": "MiPrimeraEncarta\\Form1 .cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\gitMVC\\lol\\MiPrimeraEncarta\\MiPrimeraEncarta\\Program.cs",
+              "RelativeDocumentMoniker": "MiPrimeraEncarta\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\gitMVC\\lol\\MiPrimeraEncarta\\MiPrimeraEncarta\\Program.cs",
+              "RelativeToolTip": "MiPrimeraEncarta\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T05:41:59.784Z",
+              "WhenOpened": "2026-03-10T19:25:12.711Z",
               "EditorCaption": ""
             }
           ]

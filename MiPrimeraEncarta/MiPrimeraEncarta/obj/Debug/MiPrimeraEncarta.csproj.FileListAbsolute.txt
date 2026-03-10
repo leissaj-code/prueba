@@ -8,3 +8,12 @@ C:\Users\sgjas\source\repos\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimer
 C:\Users\sgjas\source\repos\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimeraEncarta.exe
 C:\Users\sgjas\source\repos\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimeraEncarta.pdb
 C:\Users\sgjas\source\repos\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimeraEncarta.exe.config
+C:\Users\Administrator\Desktop\gitMVC\lol\MiPrimeraEncarta\MiPrimeraEncarta\bin\Debug\MiPrimeraEncarta.exe.config
+C:\Users\Administrator\Desktop\gitMVC\lol\MiPrimeraEncarta\MiPrimeraEncarta\bin\Debug\MiPrimeraEncarta.exe
+C:\Users\Administrator\Desktop\gitMVC\lol\MiPrimeraEncarta\MiPrimeraEncarta\bin\Debug\MiPrimeraEncarta.pdb
+C:\Users\Administrator\Desktop\gitMVC\lol\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimeraEncarta.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\gitMVC\lol\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimeraEncarta.Properties.Resources.resources
+C:\Users\Administrator\Desktop\gitMVC\lol\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimeraEncarta.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\gitMVC\lol\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimeraEncarta.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\gitMVC\lol\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimeraEncarta.exe
+C:\Users\Administrator\Desktop\gitMVC\lol\MiPrimeraEncarta\MiPrimeraEncarta\obj\Debug\MiPrimeraEncarta.pdb

@@ -17,6 +17,6 @@ namespace MiPrimeraEncarta
 
             // ── Lanzar aplicación principal ─────────────────────────────
             Application.Run(new Form1());
-        }
-    }
+        }//ptm asdkposak dpasji fpsij
+    }//skdmakld
 }
